@@ -1,7 +1,7 @@
 # Show / no show
 
 It turns out that during a lot of Meetups (**not** only Ansible Benelux) a lot of people
-sign-up for the Meetup, thus hogging a space, food and drinks, and then just do *not*
+sign-up for the Meetup, thus hogging a space, food and drinks, and then just do **not**
 show up. This means that the organisational effort and expense are wasted, and the food
 typically has to be thrown away which is a huge waste.
 
