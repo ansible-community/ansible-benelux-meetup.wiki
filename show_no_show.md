@@ -44,11 +44,11 @@ So we try to make this a little better by
 
 ### The meaning of codes
 
-| Code   | Meaning                                              |
-|:------:|:-----------------------------------------------------|
-| _yes_  | Attendee signed up and showed                        |
-| **no** | Attendee signed up and did not show or canceled late |
-| _xxx__ | Attendee signed up for the upcoming event            |
+| Code    | Meaning                                              |
+|:-------:|:-----------------------------------------------------|
+| _yes_   | Attendee signed up and showed                        |
+| **no**  | Attendee signed up and did not show or canceled late |
+| __xxx__ | Attendee signed up for the upcoming event            |
 
 ### All people that ever signed up for a Meetup
 
