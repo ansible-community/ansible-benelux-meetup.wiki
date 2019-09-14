@@ -34,12 +34,73 @@ So we try to make this a little better by
 
 ## Attendance list
 
+### Meetup overview
+
+| Nr | Location                  | Date       | Subject                             |
+|:--:|:--------------------------|------------|-------------------------------------|
+| 1. | Hilversum  - SLTN         | 2018-10-13 | Ansible module workshop             |
+| 2. | Nijmegen   - RootNet      | 2019-06-08 | Ansible operator workshop           |
+| 3. | Nieuwegein - AT Computing | 2019-10-12 | Ansible Molecule workshop           |
+
 This list shows all people that *ever* signed up for a Meetup and showed or where no-show.
 
-| Name     | Hilversum    | Nijmegen      | Nieuwegein    |
-|          | 2018-10-13   | 2019-06-08    | 2019-06-08    |
-|          | show - not   | show - not    | show - not    |
-|----------|--------------|---------------|---------------|
-
-
-
+| Name                    | 1 - Hsum | 2 - Nmgn | 3 - Nwgn |
+|-------------------------|:--------:|:--------:|:--------:|
+| Alban Barbosa           |          | _yes_    |          |
+| Alexey Preobrazhenskiy  | **no**   |          |          |
+| Ali Malik               | **no**   |          |          |
+| Appie                   |          | _yes_    |          |
+| Andrea                  |          | _yes_    | **no**   |
+| Arpit Agarwal           | _yes_    |          |          |
+| Arsinel Radu            | **no**   |          |          |
+| Ashraf Hassan           | **no**   |          |          |
+| Bas Meijer              | _yes_    | _yes_    |          |
+| Bert van der Lingen     | **no**   |          |          |
+| Capar Nijhuis           | **no**   |          |          |
+| Carol Chen              | _yes_    | _yes_    |          |
+| Charl van Niekerk       |          | _yes_    |          |
+| Chris                   |          | _yes_    | **no**   |
+| Christian               |          | _yes_    |          |
+| Christof Ameye          |          | _yes_    | **no**   |
+| Daan Hoogland           | **no**   |          |          |
+| Edward van Hazendonk    |          | _yes_    |          |
+| Erick Staal             |          | _yes_    |          |
+| Fabio Martins           | _yes_    |          |          |
+| Garcia de Oliveira      | _yes_    |          |          |
+| Geert Stappers          | _yes_    |          |          |
+| Gábor Nyers             | _yes_    |          |          |
+| Ingemar                 |          | _yes_    |          |
+| Ivo van Geel            | **no**   | _yes_    |          |
+| JP Mens                 | _yes_    | _yes_    |          |
+| Janno Schouwenburg      | **no**   |          |          |
+| Jeroen Baten            |          | _yes_    |          |
+| Joey Weijters           | _yes_    |          |          |
+| Jornack Hupkens         |          | _yes_    |          |
+| Kasra Amirsarvari       | **no**   |          |          |
+| Kirill Afanasiev        | **no**   |          |          |
+| Maarten                 |          | _yes_    |          |
+| Maarten Diemel          | _yes_    |          |          |
+| Marius Malis            | **no**   |          |          |
+| Mark Janssen            | _yes_    | _yes_    |          |
+| Marko Vrgotic           | **no**   |          |          |
+| Mike Cee                | **no**   |          |          |
+| Mohamed Nagy            |          | _yes_    | **no**   |
+| Murillo Lopes           | **no**   |          |          |
+| Oscar Buse              | **no**   |          |          |
+| Osman Ungur             | **no**   |          |          |
+| Phani Bhushan           | _yes_    |          |          |
+| René Bod                | _yes_    |          |          |
+| Richard Schutte         | _yes_    |          |          |
+| Rinck Sonnenberg        | _yes_    |          |          |
+| Rob Oostendorp          | _yes_    |          |          |
+| Rodric Vos              | _yes_    |          |          |
+| Serge van Ginderachter  |          | _yes_    |          |
+| Simon Barendse          | _yes_    |          |          |
+| Stappers Geert          |          | _yes_    |          |
+| Stefan Joosten          |          | _yes_    |          |
+| Stephan Mitschke        |          | _yes_    |          |
+| Ton Kersten             | _yes_    | _yes_    |          |
+| Toshaan Bharvani        |          | _yes_    |          |
+| Yorick Gruijthuijzen    | _yes_    |          |          |
+| Yvo Wiskerke            | **no**   |          |          |
+| arpit agarwal           |          | _yes_    | **no**   |
