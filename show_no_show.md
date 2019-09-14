@@ -54,6 +54,6 @@ So we try to make this a little better by
 
 ### All people that ever signed up for a Meetup
 
-![Meetup table](https://github.com/ansible-community/ansible-benelux-meetup/blob/master/meetup_attendencee.pdf)
+[Meetup table](https://github.com/ansible-community/ansible-benelux-meetup/blob/master/meetup_attendencee.pdf)
 
 Date: **2019-09-14**
