@@ -52,7 +52,9 @@ So we try to make this a little better by
 | **YYY** | Attendee has a yellow card and is **under caution**                     |
 | **RRR** | Attendee has a **red** card and excluded from the next two Meetups      |
 
-### All people that ever signed up for a Meetup
+### Meetup statistics
+
+In the link there is a PDF with an overview of all show and no-shows. The names have been removed.
 
 [Meetup table](https://github.com/ansible-community/ansible-benelux-meetup/blob/master/meetup_attendencee.pdf)
 
