@@ -36,11 +36,11 @@ So we try to make this a little better by
 
 ### Meetup overview
 
-| Nr | Location                  | Date       | Subject                             |
-|:--:|:--------------------------|------------|-------------------------------------|
-| 1. | Hilversum  - SLTN         | 2018-10-13 | Ansible module workshop             |
-| 2. | Nijmegen   - RootNet      | 2019-06-08 | Ansible operator workshop           |
-| 3. | Nieuwegein - AT Computing | 2019-10-12 | Ansible Molecule workshop           |
+| Code      | Location                  | Date       | Subject                             |
+|:---------:|:--------------------------|------------|-------------------------------------|
+|  1 - Hsum | Hilversum  - SLTN         | 2018-10-13 | Ansible module workshop             |
+|  2 - Nmgn | Nijmegen   - RootNet      | 2019-06-08 | Ansible operator workshop           |
+|  3 - Nwgn | Nieuwegein - AT Computing | 2019-10-12 | Ansible Molecule workshop           |
 
 ### The meaning of codes
 
