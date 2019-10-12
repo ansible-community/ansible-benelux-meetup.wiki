@@ -52,6 +52,7 @@ So we try to make this a little better by
 | **YYY** | Attendee has a yellow card and is **under caution**                     |
 | **RRR** | Attendee has a **red** card and excluded from the next two Meetups      |
 
+
 Be aware that a cancellation less than 24 hour before the Meetup starts, is considered to be a **no_show**. 
 
 ### Meetup statistics
