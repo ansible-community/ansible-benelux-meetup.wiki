@@ -53,7 +53,7 @@ So we try to make this a little better by
 | **RRR** | Attendee has a **red** card and excluded from the next two Meetups      |
 
 
-Be aware that a cancellation less than 24 hour before the Meetup starts, is considered to be a **no_show**. 
+Please, be aware that a cancellation less than 24 hour before the Meetup starts, is considered to be a **no_show**. This is just because it is way to late to make changes to the venue size and the ordered food and drinks.
 
 ### Meetup statistics
 
