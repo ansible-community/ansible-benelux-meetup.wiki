@@ -41,6 +41,7 @@ So we try to make this a little better by
 |  1 - Hsum | Hilversum  - SLTN         | 2018-10-13 | Ansible module workshop             |
 |  2 - Nmgn | Nijmegen   - RootNet      | 2019-06-08 | Ansible operator workshop           |
 |  3 - Nwgn | Nieuwegein - AT Computing | 2019-10-12 | Ansible Molecule workshop           |
+|  4 - Antw | Antwerp - Don Bosco       | 2020-02-22 | Ansible and Windows workshop        |
 
 ### The meaning of codes
 
