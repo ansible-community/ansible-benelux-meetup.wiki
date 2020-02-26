@@ -62,4 +62,4 @@ In the link there is a PDF with an overview of all show and no-shows. The names 
 
 [Meetup table](https://github.com/ansible-community/ansible-benelux-meetup/blob/master/meetup_attendencee.pdf)
 
-Date: **2019-10-13**
+Date: **2020-02-25**
